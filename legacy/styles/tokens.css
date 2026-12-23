@@ -1,0 +1,55 @@
+/* ═══════════════════════════════════════════════
+   PHOSPHOR — design tokens
+   A projection booth lit by a CRT: pitch black,
+   terminal green, one red for the cricket ball.
+   ═══════════════════════════════════════════════ */
+
+:root {
+  /* Color */
+  --void: #000000; /* page background — pitch black */
+  --panel: #0a0e0b; /* card surfaces, one step up from the void */
+  --panel-2: #0f150f; /* hovered / raised surfaces */
+  --terminal: #dcecdf; /* primary text, faintly green-washed */
+  --phosphor: #3dff88; /* the accent: links, hovers, cursor, active states */
+  --phosphor-dim: #1c9d54; /* rules, borders, quiet accent */
+  --dim: #6c8a75; /* secondary text, captions, roles */
+  --seam: #d64535; /* cricket-ball red — used sparingly, never beside phosphor */
+
+  --line: #ffffff14; /* hairlines */
+  --line-soft: #ffffff0a;
+
+  /* Type */
+  --display: "Bricolage Grotesque", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --body: "Instrument Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  --t-12: 0.75rem;
+  --t-14: 0.875rem;
+  --t-16: 1rem;
+  --t-18: 1.125rem;
+  --t-24: 1.5rem;
+  --t-36: 2.25rem;
+  --t-56: 3.5rem;
+  --t-hero: clamp(3rem, 9vw, 8rem);
+
+  /* Layout */
+  --wrap: 1200px;
+  --pad: 24px;
+  --rhythm: 160px;
+  --r-card: 8px;
+  --r-pill: 999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-io: cubic-bezier(0.76, 0, 0.24, 1);
+
+  /* Runtime-driven (set by JS) */
+  --letterbox: 0px;
+  --warmth: 0;
+}
+
+@media (max-width: 860px) {
+  :root {
+    --rhythm: 96px;
+  }
+}

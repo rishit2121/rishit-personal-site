@@ -1,0 +1,346 @@
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Rishit Agrawal — Now Showing</title>
+<meta name="description" content="Rishit Agrawal — builder, CS @ Berkeley. A portfolio, shot as a feature film." />
+<meta name="theme-color" content="#000000" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  rel="stylesheet"
+  href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap"
+/>
+
+<link rel="stylesheet" href="/styles/tokens.css" />
+<link rel="stylesheet" href="/styles/base.css" />
+<link rel="stylesheet" href="/styles/scenes.css" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+
+<a class="skip-link" href="#scene-hero">Skip to content</a>
+
+<!-- ═══ GLOBAL LAYERS ═══ -->
+<div class="grain" aria-hidden="true"></div>
+<div class="scanlines" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<div class="letterbox letterbox--top" aria-hidden="true"></div>
+<div class="letterbox letterbox--bottom" aria-hidden="true"></div>
+
+<div class="cursor" aria-hidden="true" data-cursor>
+  <div class="cursor__beam" data-cursor-beam><span class="cursor__label">▶ VIEW</span></div>
+  <svg class="cursor__ball" viewBox="0 0 20 20" data-cursor-ball>
+    <circle cx="10" cy="10" r="9" fill="var(--seam)" />
+    <circle cx="10" cy="10" r="9" fill="none" stroke="#00000055" stroke-width="1.4" />
+    <path d="M4.2 3.2C6.6 6.4 6.6 13.6 4.2 16.8" stroke="#F4EFE6" stroke-width="1.1" fill="none" stroke-linecap="round" />
+    <path d="M15.8 3.2C13.4 6.4 13.4 13.6 15.8 16.8" stroke="#F4EFE6" stroke-width="1.1" fill="none" stroke-linecap="round" />
+    <g stroke="#F4EFE6" stroke-width=".5" opacity=".75">
+      <path d="M5.4 6.4h9.2M4.6 10h10.8M5.4 13.6h9.2" />
+    </g>
+  </svg>
+</div>
+
+<!-- ═══ TITLE SEQUENCE — the house curtains ═══ -->
+<div class="intro" data-intro>
+  <div class="curtain curtain--l" data-curtain-l></div>
+  <div class="curtain curtain--r" data-curtain-r></div>
+
+  <div class="intro__stage" data-intro-stage>
+    <div class="intro__flash" data-intro-flash></div>
+    <div class="intro__slate mono" data-intro-slate>RA PRODUCTIONS<i class="caret"></i></div>
+    <div class="intro__card mono" data-intro-card>A RISHIT AGRAWAL PRODUCTION</div>
+    <div class="intro__name" data-intro-name aria-hidden="true"></div>
+    <div class="intro__sub mono" data-intro-sub>NOW SHOWING · BERKELEY, CA</div>
+    <button class="intro__skip mono" data-intro-skip type="button">SKIP ⏭</button>
+  </div>
+</div>
+
+<!-- ═══ NAV ═══ -->
+<header class="nav" data-nav>
+  <a class="nav__brand mono" href="#scene-hero">RA<span>·</span>PROD</a>
+  <nav class="nav__right">
+    <div class="nav__scenes mono" data-scene-menu>
+      <button type="button" class="nav__btn mono" data-scene-toggle aria-expanded="false" aria-controls="scene-list">
+        scenes <span class="nav__chev">⌄</span>
+      </button>
+      <ul class="nav__list" id="scene-list" data-scene-list hidden>
+        <li><a href="#scene-hero"><b>01</b> Now Showing</a></li>
+        <li><a href="#scene-about"><b>02</b> Cold Open</a></li>
+        <li><a href="#scene-chapters"><b>03</b> The Chapters</a></li>
+        <li><a href="#scene-projects"><b>04</b> The Poster Wall</a></li>
+        <li><a href="#scene-credits"><b>05</b> End Credits</a></li>
+      </ul>
+    </div>
+    <a class="nav__btn nav__btn--ghost mono" href="/resume.pdf" target="_blank" rel="noopener">resume ↗</a>
+  </nav>
+</header>
+
+<main>
+  <!-- ═══ SCENE 01 — HERO ═══ -->
+  <section class="scene scene--hero" id="scene-hero" data-scene data-scene-no="01" data-scene-title="NOW SHOWING">
+    <div class="beam" aria-hidden="true"></div>
+    <div class="wrap hero">
+      <p class="eyebrow mono">SCENE 01 — NOW SHOWING</p>
+      <h1 class="hero__name" data-vf-name><span class="sr-only">Rishit Agrawal</span></h1>
+      <p class="hero__tag">Builder. CS @ Berkeley.</p>
+      <p class="hero__now mono">
+        Currently shooting: <span class="hero__cycle" data-cycle><span data-cycle-out></span><i class="caret"></i></span>
+      </p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#scene-projects" data-magnetic>▶ Watch the work</a>
+        <a class="btn" href="#scene-credits" data-magnetic>Skip to credits</a>
+      </div>
+    </div>
+
+    <div class="player" data-player>
+      <button class="player__toggle" type="button" data-player-toggle aria-label="Play soundtrack">
+        <span class="player__icon" data-player-icon>♪</span>
+      </button>
+      <div class="player__meta">
+        <span class="mono player__label">now playing</span>
+        <span class="mono player__track" data-player-track>—</span>
+      </div>
+      <div class="player__viz" data-player-viz aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <button class="player__next mono" type="button" data-player-next aria-label="Next track">⏭</button>
+    </div>
+
+    <p class="hero__scroll mono">SCROLL TO BEGIN ↓</p>
+  </section>
+
+  <!-- ═══ SCENE 02 — COLD OPEN ═══ -->
+  <section class="scene" id="scene-about" data-scene data-scene-no="02" data-scene-title="COLD OPEN">
+    <div class="wrap about">
+      <div class="about__left">
+        <p class="eyebrow mono">SCENE 02 — COLD OPEN</p>
+        <h2 class="h2">About me</h2>
+
+        <!-- ▼ REPLACE THIS COPY — placeholder until Rishit writes his own ▼ -->
+        <div class="about__bio">
+          <p>
+            I build things people actually use. I co-founded <b>Cookr</b> and grew it to
+            100,000+ students across 40+ campuses, and right now I'm shooting
+            <b>Talkode</b> and <b>Spolm</b> — one teaches you to interview, the other shows
+            you exactly how your agents fail.
+          </p>
+          <p>
+            In between there's research: two published papers on retrieval and security,
+            and a stubborn habit of rewriting a system until the latency graph looks
+            boring. I like problems where the interesting part is the constraint, not
+            the feature list.
+          </p>
+          <p>
+            I'm studying CS at Berkeley, and I'm looking for a summer 2027 internship
+            where I can ship something people rely on.
+          </p>
+        </div>
+        <!-- ▲ REPLACE THIS COPY ▲ -->
+      </div>
+
+      <aside class="about__right">
+        <div class="hobbies" data-hobbies>
+          <p class="hobbies__label mono">OFF CAMERA</p>
+          <!-- rendered by js/hobbies.js -->
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ═══ SCENE 03 — THE CHAPTERS ═══ -->
+  <section class="scene scene--chapters" id="scene-chapters" data-scene data-scene-no="03" data-scene-title="THE CHAPTERS">
+    <div class="chapters" data-chapters>
+      <div class="chapters__stage">
+        <div class="chapters__head">
+          <p class="eyebrow mono">SCENE 03 — THE CHAPTERS</p>
+          <h2 class="chapters__title">The Chapters</h2>
+        </div>
+
+        <div class="chapters__track" data-chapters-track>
+          <article class="chapter">
+            <div class="chapter__inner">
+              <p class="chapter__index" aria-hidden="true">01</p>
+              <div class="chapter__body">
+                <p class="mono chapter__ch">CH. 01 — 2024–2026</p>
+                <h3 class="chapter__co">Cookr</h3>
+                <p class="mono chapter__role">CO-FOUNDER</p>
+                <ul class="chapter__bullets">
+                  <li>Grew a campus food marketplace to <b>100,000+ students</b> across 40+ universities.</li>
+                  <li>Drove <b>$30,000+</b> in processed revenue on a React / Node / AWS stack.</li>
+                  <li>Regional Winner, Startup World Cup.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="mono chapter__counter">00:01 / 00:04</p>
+          </article>
+
+          <article class="chapter">
+            <div class="chapter__inner">
+              <p class="chapter__index" aria-hidden="true">02</p>
+              <div class="chapter__body">
+                <p class="mono chapter__ch">CH. 02 — 2025</p>
+                <h3 class="chapter__co">Deepvista</h3>
+                <p class="mono chapter__role">SOFTWARE ENGINEER INTERN</p>
+                <ul class="chapter__bullets">
+                  <li>Cut retrieval latency <b>70%</b> by restructuring the vector index and caching layer.</li>
+                  <li>Shipped the evaluation harness the team now gates releases on.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="mono chapter__counter">00:02 / 00:04</p>
+          </article>
+
+          <article class="chapter">
+            <div class="chapter__inner">
+              <p class="chapter__index" aria-hidden="true">03</p>
+              <div class="chapter__body">
+                <p class="mono chapter__ch">CH. 03 — 2024</p>
+                <h3 class="chapter__co">SJSU Research</h3>
+                <p class="mono chapter__role">RESEARCH ASSISTANT · RETRIEVAL</p>
+                <ul class="chapter__bullets">
+                  <li>First-author paper on retrieval efficiency — published with <b>Springer</b>.</li>
+                  <li>Benchmarked hybrid dense/sparse retrieval across 6 corpora.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="mono chapter__counter">00:03 / 00:04</p>
+          </article>
+
+          <article class="chapter">
+            <div class="chapter__inner">
+              <p class="chapter__index" aria-hidden="true">04</p>
+              <div class="chapter__body">
+                <p class="mono chapter__ch">CH. 04 — 2023</p>
+                <h3 class="chapter__co">SJSU Research</h3>
+                <p class="mono chapter__role">RESEARCH ASSISTANT · SECURITY</p>
+                <ul class="chapter__bullets">
+                  <li>Co-authored a security paper presented at <b>ICISSP</b>.</li>
+                  <li>Built the instrumentation pipeline behind the study's dataset.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="mono chapter__counter">00:04 / 00:04</p>
+          </article>
+        </div>
+
+        <div class="chapters__progress" aria-hidden="true"><i data-chapters-progress></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SCENE 04 — THE POSTER WALL ═══ -->
+  <section class="scene" id="scene-projects" data-scene data-scene-no="04" data-scene-title="THE POSTER WALL">
+    <div class="wrap">
+      <p class="eyebrow mono">SCENE 04 — THE POSTER WALL</p>
+      <h2 class="h2">The Poster Wall</h2>
+
+      <div class="posters" data-posters>
+        <div class="poster-slot">
+          <article class="poster" data-poster data-poster-id="talkode" tabindex="0">
+            <div class="poster__glare" aria-hidden="true"></div>
+            <div class="poster__inner">
+              <p class="mono poster__pres">RA PRODUCTIONS PRESENTS</p>
+              <div class="poster__block">
+                <h3 class="poster__title">TALKODE</h3>
+                <p class="poster__tagline">“Every interview deserves a director.”</p>
+                <p class="mono poster__billing">NEXT.JS · FASTAPI · DEEPGRAM · GPT-4o</p>
+              </div>
+            </div>
+            <div class="poster__back">
+              <ul>
+                <li>Real-time voice interviews with sub-second turn latency.</li>
+                <li>Scored feedback rubric generated per answer, not per session.</li>
+              </ul>
+              <div class="poster__links">
+                <a class="mono" href="#" target="_blank" rel="noopener">▶ LIVE SITE</a>
+                <a class="mono" href="https://github.com/rishit2121" target="_blank" rel="noopener">⌥ GITHUB</a>
+              </div>
+            </div>
+          </article>
+          <p class="review mono"><span>★★★★★</span> “Best Delivery, HackDavis” — Judges' Panel</p>
+        </div>
+
+        <div class="poster-slot">
+          <article class="poster" data-poster data-poster-id="spolm" tabindex="0">
+            <div class="poster__glare" aria-hidden="true"></div>
+            <div class="poster__inner">
+              <p class="mono poster__pres">RA PRODUCTIONS PRESENTS</p>
+              <div class="poster__block">
+                <h3 class="poster__title">SPOLM</h3>
+                <p class="poster__tagline">“Your agents will fail. Watch how.”</p>
+                <p class="mono poster__billing">PYTHON · OTEL · NEO4J · LANGCHAIN</p>
+              </div>
+            </div>
+            <div class="poster__back">
+              <ul>
+                <li>Traces every agent step into a queryable failure graph.</li>
+                <li>Replays a broken run against a patched prompt in one command.</li>
+              </ul>
+              <div class="poster__links">
+                <a class="mono" href="#" target="_blank" rel="noopener">▶ LIVE SITE</a>
+                <a class="mono" href="https://github.com/rishit2121" target="_blank" rel="noopener">⌥ GITHUB</a>
+              </div>
+            </div>
+          </article>
+          <p class="review mono"><span>★★★★★</span> “Top 10% of YC applicants” — Y Combinator</p>
+        </div>
+
+        <div class="poster-slot">
+          <article class="poster" data-poster data-poster-id="cookr" tabindex="0">
+            <div class="poster__glare" aria-hidden="true"></div>
+            <div class="poster__inner">
+              <p class="mono poster__pres">RA PRODUCTIONS PRESENTS</p>
+              <div class="poster__block">
+                <h3 class="poster__title">COOKR</h3>
+                <p class="poster__tagline">“100,000 students can't be wrong.”</p>
+                <p class="mono poster__billing">REACT · NODE · AWS · SUPABASE</p>
+              </div>
+            </div>
+            <div class="poster__back">
+              <ul>
+                <li>100,000+ students served across 40+ campuses.</li>
+                <li>$30,000+ processed with zero payment incidents.</li>
+              </ul>
+              <div class="poster__links">
+                <a class="mono" href="#" target="_blank" rel="noopener">▶ LIVE SITE</a>
+                <a class="mono" href="https://github.com/rishit2121" target="_blank" rel="noopener">⌥ GITHUB</a>
+              </div>
+            </div>
+          </article>
+          <p class="review mono"><span>★★★★★</span> “Regional Winner” — Startup World Cup</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SCENE 05 — END CREDITS ═══ -->
+  <section class="scene scene--credits" id="scene-credits" data-scene data-scene-no="05" data-scene-title="END CREDITS">
+    <div class="credits" data-credits>
+      <div class="credits__pin" data-credits-pin>
+        <div class="credits__viewport">
+          <p class="eyebrow eyebrow--credits mono">SCENE 05 — END CREDITS</p>
+          <div class="credits__roll" data-credits-roll>
+            <div class="credit"><p class="mono">DIRECTED BY</p><h3>RISHIT AGRAWAL</h3></div>
+            <div class="credit"><p class="mono">WRITTEN IN</p><h3>TYPESCRIPT &amp; PYTHON</h3></div>
+            <div class="credit">
+              <p class="mono">DIRECTOR OF EMAIL</p>
+              <h3><a href="mailto:rishit.agrawal121@gmail.com">rishit.agrawal121@gmail.com</a></h3>
+            </div>
+            <div class="credit">
+              <p class="mono">STUNT DOUBLES</p>
+              <h3>
+                <a href="https://github.com/rishit2121" target="_blank" rel="noopener">GITHUB</a>
+                <i>·</i>
+                <a href="https://www.linkedin.com/in/rishit-agrawal-8b21732a6/" target="_blank" rel="noopener">LINKEDIN</a>
+              </h3>
+            </div>
+            <div class="credit"><p class="mono">AVAILABLE FOR WORK</p><h3>MAY 18 — AUG 21, 2027</h3></div>
+            <div class="credit"><p class="mono">NO LLMS WERE HARMED</p><h3 class="credit--small">IN THE MAKING OF THIS SITE</h3></div>
+          </div>
+        </div>
+      </div>
+      <div class="fin" data-fin>
+        <p class="fin__word">FIN.</p>
+        <p class="mono fin__post">rishit agrawal · berkeley, ca</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script type="module" src="/js/main.js"></script>

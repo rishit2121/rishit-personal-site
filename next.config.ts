@@ -1,9 +1,10 @@
 import type { NextConfig } from "next";
 
+// Static export → plain HTML/CSS/JS in `out/`, deployable to Netlify or any static host.
+// (cacheComponents / partialPrefetching aren't supported with `output: "export"`.)
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  output: "export",
+  images: { unoptimized: true },
   turbopack: {
     rules: {
       "*.css": {

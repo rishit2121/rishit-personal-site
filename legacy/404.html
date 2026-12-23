@@ -1,0 +1,88 @@
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Scene Missing — Rishit Agrawal</title>
+<meta name="theme-color" content="#000000" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  rel="stylesheet"
+  href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap"
+/>
+<link rel="stylesheet" href="/styles/tokens.css" />
+<link rel="stylesheet" href="/styles/base.css" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+
+<style>
+  body {
+    min-height: 100svh;
+    display: grid;
+    place-items: center;
+    padding: 40px var(--pad);
+  }
+
+  .missing {
+    width: min(620px, 100%);
+    text-align: center;
+  }
+
+  .missing__reel {
+    width: 96px;
+    height: 96px;
+    margin: 0 auto 40px;
+    animation: turn 9s linear infinite;
+  }
+
+  @keyframes turn {
+    to { transform: rotate(360deg); }
+  }
+
+  .missing__eyebrow {
+    color: var(--dim);
+    margin-bottom: 18px;
+  }
+
+  .missing h1 {
+    font-size: clamp(2.75rem, 9vw, 4.5rem);
+    letter-spacing: -0.04em;
+    margin-bottom: 18px;
+  }
+
+  .missing__sub {
+    color: var(--dim);
+    max-width: 44ch;
+    margin: 0 auto 36px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .missing__reel { animation: none; }
+  }
+</style>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="scanlines" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+
+<main class="missing">
+  <svg class="missing__reel" viewBox="0 0 100 100" aria-hidden="true">
+    <circle cx="50" cy="50" r="44" fill="none" stroke="var(--dim)" stroke-width="2" />
+    <circle cx="50" cy="50" r="8" fill="var(--phosphor)" />
+    <g fill="none" stroke="var(--phosphor-dim)" stroke-width="2">
+      <circle cx="50" cy="24" r="9" />
+      <circle cx="72" cy="63" r="9" />
+      <circle cx="28" cy="63" r="9" />
+    </g>
+  </svg>
+
+  <p class="mono missing__eyebrow">SCENE 404 — DELETED SCENE</p>
+  <h1>SCENE MISSING</h1>
+  <p class="missing__sub">
+    This reel never made the final cut. The projectionist has been notified.
+  </p>
+
+  <a class="btn btn--primary" href="/">← Back to the feature presentation</a>
+</main>
+
+<script type="module">
+  document.body.classList.add('grain-on');
+</script>
