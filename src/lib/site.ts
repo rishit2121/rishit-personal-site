@@ -14,7 +14,7 @@ export const site = {
   email: "rishit.agrawal@berkeley.edu",
   github: "https://github.com/rishit2121",
   linkedin: "https://www.linkedin.com/in/rishit-agrawal-8b21732a6/",
-  resume: "/resume.pdf",
+  resume: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/resume.pdf`,
   summary:
     "I build AI systems and the infrastructure under them, from a security gateway for AI agents to a platform that served 100,000+ students. I also research ML and malware detection.",
 } as const
