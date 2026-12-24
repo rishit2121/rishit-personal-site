@@ -90,13 +90,13 @@ export function Research() {
       <ul className="space-y-6">
         {research.map((r) => (
           <li key={r.title}>
-            <Row title={r.title} meta={r.venue} />
+            <Row title={<Ext href={r.href}>{r.title}</Ext>} meta={r.venue} />
             <p className="mt-1 text-[15px] text-foreground/85">{r.detail}</p>
           </li>
         ))}
       </ul>
       <p className="mt-6 text-sm text-muted-foreground">
-        Springer papers appear in <i>{researchBook}</i>. Work done at San Jose State University.
+        Springer papers appear in <i>{researchBook}</i>. ICISSP and Springer work done at San Jose State University.
       </p>
     </Section>
   )

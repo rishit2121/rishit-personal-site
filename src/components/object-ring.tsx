@@ -182,7 +182,7 @@ const OBJECTS: Obj[] = [
     },
   },
   {
-    label: "Authority",
+    label: "AI + Security",
     tilt: [0, 0, 0],
     build: (c) => {
       box(c, [0, -0.11, 0], [0.32, 0.26, 0.11], 1000, 0.45)

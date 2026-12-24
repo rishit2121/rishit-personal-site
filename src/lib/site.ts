@@ -127,19 +127,28 @@ export const projects: Project[] = [
 
 export const research = [
   {
-    title: "Steganographic capacity of learning models",
-    venue: "Springer",
-    detail: "CNN, RNN and regression models in PyTorch.",
+    title: "Trident: Improving Malware Detection with LLMs and Behavioral Features",
+    venue: "arXiv preprint, 2026",
+    detail: "With Rebecca Saul and David Wagner at Berkeley. LLM-generated behavioral rules, a decision tree and direct LLM analysis, combined by majority vote.",
+    href: "https://arxiv.org/abs/2605.00297",
   },
   {
-    title: "Chatbot vs. human text classification",
-    venue: "Springer",
-    detail: "1M+ samples, 4 embeddings, 6 ML/DL models, >99% accuracy.",
-  },
-  {
-    title: "Malware-to-image transformations for family classification",
+    title: "A Comparison of Selected Image Transformation Techniques for Malware Classification",
     venue: "ICISSP 2026",
-    detail: "8 techniques compared across 92 experiments and 8 models.",
+    detail: "8 malware-to-image techniques compared across 92 experiments and 8 models.",
+    href: "https://arxiv.org/abs/2509.10838",
+  },
+  {
+    title: "On the Steganographic Capacity of Selected Learning Models",
+    venue: "Springer, 2025",
+    detail: "How many bits of trained model weights can be overwritten before accuracy drops.",
+    href: "https://doi.org/10.1007/978-3-031-83157-7_16",
+  },
+  {
+    title: "Distinguishing Chatbot from Human",
+    venue: "Springer, 2025",
+    detail: "1M+ samples, 4 embeddings, 6 ML/DL models, >99% accuracy.",
+    href: "https://doi.org/10.1007/978-3-031-83157-7_19",
   },
 ] as const
 

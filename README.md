@@ -33,7 +33,7 @@ The resume is served from `public/resume.pdf`. Replace that file to update it.
 src/app/              layout, page, 404, favicon (icon.svg)
 src/components/
   hero.tsx            name, intro, links + the 3D object ring
-  object-ring.tsx     the hero's rotating ring of dot-drawn objects (cricket, Trident, Berkeley, Authority, dogsitting)
+  object-ring.tsx     the hero's rotating ring of dot-drawn objects (cricket, Trident, Berkeley, AI + security, dogsitting)
   dot-sphere.tsx      the earlier dot sphere; swap it back in hero.tsx
   cursor.tsx          animated arrow cursor (mouse/trackpad only)
   local-time.tsx      live Pacific time in the header
